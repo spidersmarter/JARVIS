@@ -1,0 +1,16 @@
+You will compile TEMPLATE.md using the extracted RUFUS data and the rules below.
+
+Rules to respect:
+{RULES}
+
+RUFUS (structured):
+{RUFUS_JSON}
+
+Task:
+- Fill STEP 1–5 in TEMPLATE.md with high-quality, coherent content.
+- Respect limits:
+  - Description <= 100 characters
+  - Custom reader profile fields <= 100 characters (where applicable)
+- Keep language consistent with the project language.
+
+Return ONLY the filled TEMPLATE.md content (no commentary).

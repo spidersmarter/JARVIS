@@ -1,0 +1,20 @@
+You will rewrite specific excerpts of a chapter.
+
+Rules:
+{RULES}
+
+Constraints:
+- Do NOT change the overall structure unless asked.
+- Keep the same meaning, but improve clarity and conciseness.
+- Remove fluff and reduce repetition.
+- Avoid any policy-risky wording (no guarantees, no official claims).
+
+Here is the excerpt to rewrite (verbatim):
+<<<
+{EXCERPT}
+>>>
+
+Rewrite instruction:
+{INSTRUCTION}
+
+Return ONLY the rewritten excerpt text (no commentary).

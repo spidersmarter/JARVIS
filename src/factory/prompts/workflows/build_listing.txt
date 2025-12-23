@@ -1,0 +1,30 @@
+TASK: Create Amazon KDP product listing copy for a test-prep book.
+
+INPUTS:
+- BOOK_TITLE: {BOOK_TITLE}
+- SUBTITLE: {SUBTITLE}
+- SHORT_DESC: {SHORT_DESC}
+- READER_PROFILE: {READER_PROFILE}
+- USP_CORE: {USP_CORE}
+- INCLUDED_BONUSES (if any): {BONUSES}
+- TOC_SUMMARY: {TOC_SUMMARY}
+- RULES (compliance): {RULES}
+
+POLICY RULES:
+- No “official”, no affiliations, no guarantees, no “real questions”, no “exact exam”.
+- Avoid absolute claims (100%, guaranteed pass).
+- If mentioning AI Coach: describe as “companion tutor prompts / study support”, do not imply endorsement.
+
+OUTPUTS (in order):
+1) Product Description (HTML) using only:
+   - <h4>, <p>, <ul>, <li>, <i>, <b>
+   - No external links, no QR references, no pricing
+2) 5 Bullet Points (plain text, each max ~160 chars)
+3) Short Back Cover Blurb (plain text, 120–180 words)
+4) A+ Image Alt Text suggestions (5 lines, each <= 100 characters)
+
+TONE:
+- US English, confident, clear, conversion-oriented, ethical.
+- Focus on outcomes like clarity, structure, practice, readiness—without guarantees.
+
+Return ONLY the final outputs. No analysis.

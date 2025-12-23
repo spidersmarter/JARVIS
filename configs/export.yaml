@@ -1,0 +1,16 @@
+docx:
+  font_name: "Times New Roman"
+  font_size_pt: 11
+  margins_in:
+    top: 1
+    bottom: 1
+    left: 1
+    right: 1
+
+pdf:
+  page_size: "LETTER"
+  margins_in:
+    top: 1
+    bottom: 1
+    left: 1
+    right: 1

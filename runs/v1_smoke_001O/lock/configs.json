@@ -1,0 +1,74 @@
+{
+  "models": {
+    "ollama": {
+      "host": "http://localhost:11434"
+    },
+    "models": {
+      "writer": {
+        "name": "mistral-nemo:12b",
+        "temperature": 0.6,
+        "top_p": 0.9
+      },
+      "reviewer": {
+        "name": "qwen2.5:7b",
+        "temperature": 0.2,
+        "top_p": 0.8
+      },
+      "compliance": {
+        "name": "qwen2.5:7b",
+        "temperature": 0.0,
+        "top_p": 0.8
+      }
+    },
+    "routing": {
+      "tasks": {
+        "write_chapter": "writer",
+        "write_practice_tests": "writer",
+        "fill_template": "writer",
+        "qa_review": "reviewer",
+        "compliance_scan": "compliance"
+      }
+    }
+  },
+  "generation": {
+    "run": {
+      "default_run_id": "v1",
+      "max_fix_iterations_per_chapter": 2
+    },
+    "book": {
+      "target_words_per_chapter": 1800,
+      "target_words_intro": 1400,
+      "max_total_words": 120000
+    },
+    "output": {
+      "build_docx": true,
+      "build_pdf": true
+    },
+    "debug": {
+      "smoke_mode": true
+    }
+  },
+  "policy": {
+    "guardrails": [
+      "Write only original content. Do not reproduce real exam items.",
+      "No guarantees of passing or score outcomes.",
+      "No affiliation claims with exam vendors or agencies.",
+      "Keep tone practical and supportive; avoid fluff."
+    ]
+  },
+  "prompts": {
+    "prompts": {
+      "compliance_system": "prompts/system/compliance_system.txt",
+      "system": "prompts/system/jarvis_system.txt",
+      "compliance_agent": "prompts/agents/compliance.txt",
+      "orchestrator_agent": "prompts/agents/orchestrator.txt",
+      "reviewer": "prompts/agents/reviewer.txt",
+      "build_listing": "prompts/workflows/build_listing.txt",
+      "build_toc": "prompts/workflows/build_toc.txt",
+      "fill_template": "prompts/workflows/fill_template.txt",
+      "qa_rewrite": "prompts/workflows/qa_review.txt",
+      "write_chapter": "prompts/workflows/write_chapter.txt",
+      "write_practice_tests": "prompts/workflows/write_practice_tests.txt"
+    }
+  }
+}

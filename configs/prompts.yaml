@@ -1,0 +1,17 @@
+prompts:
+  # system
+  compliance_system: "prompts/system/compliance_system.txt"
+  system: "prompts/system/jarvis_system.txt"
+
+  # agent
+  compliance_agent: "prompts/agents/compliance.txt"
+  orchestrator_agent: "prompts/agents/orchestrator.txt"
+  reviewer: "prompts/agents/reviewer.txt"
+
+  # workflow
+  build_listing: "prompts/workflows/build_listing.txt"
+  build_toc: "prompts/workflows/build_toc.txt"
+  fill_template: "prompts/workflows/fill_template.txt"
+  qa_rewrite: "prompts/workflows/qa_review.txt"
+  write_chapter: "prompts/workflows/write_chapter.txt"
+  write_practice_tests: "prompts/workflows/write_practice_tests.txt"

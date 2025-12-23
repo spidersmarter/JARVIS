@@ -1,0 +1,13 @@
+2025-12-14 14:40:20 | INFO     | jarvis | Run started
+2025-12-14 14:40:20 | INFO     | jarvis | Configs loaded
+2025-12-14 14:40:20 | INFO     | jarvis | Memory KB indexed: 3 documents
+2025-12-14 14:40:20 | INFO     | jarvis | Required prompt files found (compliance/listing/tests/orchestrator)
+2025-12-14 14:40:20 | INFO     | jarvis | Prompts and templates loaded
+2025-12-14 14:40:20 | INFO     | jarvis | RUFUS parsed and inputs locked
+2025-12-14 14:40:20 | INFO     | jarvis | Chapters planned
+2025-12-14 14:41:49 | INFO     | jarvis | Template compiled
+2025-12-14 14:42:53 | INFO     | jarvis | TOC locked
+2025-12-14 14:42:53 | INFO     | jarvis | Writing chapter ch_01
+2025-12-14 14:47:03 | INFO     | jarvis | Book assembled
+2025-12-14 14:47:03 | INFO     | jarvis | Export completed
+2025-12-14 14:47:03 | INFO     | jarvis | Run completed successfully

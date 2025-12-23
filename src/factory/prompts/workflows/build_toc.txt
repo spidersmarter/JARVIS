@@ -1,0 +1,13 @@
+Given the RUFUS structure below, produce a locked Table of Contents in Markdown.
+
+RUFUS (structured):
+{RUFUS_JSON}
+
+Output format:
+- Use headings:
+  - Part I — ...
+  - Chapter 1 — ...
+  - 1.1 ...
+- Keep it clean and consistent.
+
+Return ONLY toc.lock.md content.

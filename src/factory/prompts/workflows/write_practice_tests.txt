@@ -1,0 +1,46 @@
+TASK: Generate ORIGINAL full-length practice tests for an exam-prep book.
+
+INPUTS:
+- BOOK_TITLE: {BOOK_TITLE}
+- TARGET_EXAM: {TARGET_EXAM}
+- AUDIENCE_PROFILE: {AUDIENCE_PROFILE}
+- RULES (non-negotiable): {RULES}
+- STYLE: {STYLE}
+- TOC_LOCK (if any): {TOC_LOCK}
+- TEST_SPEC (format, sections, counts, timing): {TEST_SPEC}
+
+REQUIREMENTS:
+1) Create ONLY original questions. Do NOT reproduce any real exam items.
+2) Match the skill domains listed in TEST_SPEC (e.g., Reading, Writing/Grammar, Math, Reasoning, Situational Judgment).
+3) Use realistic but fictional scenarios. No names of real candidates, no copyrighted passages.
+4) Provide:
+   A) Test Instructions (timing, pacing, how to simulate)
+   B) Test Sections with numbered questions
+   C) Answer Key
+   D) Explanations: brief for easy items, detailed for hard items
+
+DIFFICULTY & QUALITY:
+- Mix easy/medium/hard.
+- Avoid trick questions that rely on ambiguity.
+- Ensure one clearly best answer per item.
+
+FORMATTING (Markdown):
+# Practice Test {N}: {LABEL}
+## Instructions
+...
+## Section A: {SECTION_NAME}
+1. ...
+A) ...
+B) ...
+C) ...
+D) ...
+...
+## Answer Key
+1. B
+2. D
+...
+## Explanations
+1) Correct answer: B — ...
+2) Correct answer: D — ...
+
+OUTPUT ONLY the markdown for the practice test set. No extra commentary.

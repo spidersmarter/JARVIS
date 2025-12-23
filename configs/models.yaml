@@ -1,0 +1,22 @@
+ollama:
+  host: "http://localhost:11434"
+models:
+  writer:
+    name: "mistral-nemo:12b"
+    temperature: 0.6
+    top_p: 0.9
+  reviewer:
+    name: "qwen2.5:7b"
+    temperature: 0.2
+    top_p: 0.8
+  compliance:
+    name: "qwen2.5:7b"
+    temperature: 0.0
+    top_p: 0.8
+routing:
+  tasks:
+    write_chapter: writer
+    write_practice_tests: writer
+    fill_template: writer
+    qa_review: reviewer
+    compliance_scan: compliance

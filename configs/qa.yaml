@@ -1,0 +1,31 @@
+quality_gates:
+  require_headings: true
+  min_headings_per_chapter: 4
+  min_words_per_chapter: 900
+  max_words_per_chapter: 3500
+
+  forbidden_phrases:
+    - "guarantee"
+    - "guaranteed"
+    - "official"
+    - "leaked"
+    - "real exam questions"
+    - "pass for sure"
+    - "100%"
+
+  required_sections_any_of:
+    - ["Common traps", "Common mistakes", "Traps"]
+    - ["Practice", "Practice set", "Drills"]
+    - ["Recap", "Summary", "Checklist"]
+    - ["AI Coach", "AI-assisted", "AI prompts"]
+
+dedup:
+  enabled: true
+  # soglia semplice: se due paragrafi sono troppo simili -> riscrivi
+  similarity_threshold: 0.92
+  min_paragraph_len: 220
+  max_paragraphs_to_fix: 6
+
+review:
+  max_fix_iterations: 2
+  strictness: "high"

@@ -1,0 +1,15 @@
+run:
+  default_run_id: "v1"
+  max_fix_iterations_per_chapter: 2
+
+book:
+  target_words_per_chapter: 1800
+  target_words_intro: 1400
+  max_total_words: 120000
+
+output:
+  build_docx: true
+  build_pdf: true
+
+debug:
+  smoke_mode: true
